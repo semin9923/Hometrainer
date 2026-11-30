@@ -29,7 +29,7 @@
 운동 영상을 분석해 동작을 평가하는 프로그램입니다.
 시연에 사용할 영상 자료를 조사했고, PC에서 실행 결과를 시연했습니다.
 
-[팀 프로젝트 저장소](https://github.com/jeminanda/hometrainer)
+[HomeTrainer 프로젝트 자세히 보기](./hometrainer-main/)
 
 ---
 
